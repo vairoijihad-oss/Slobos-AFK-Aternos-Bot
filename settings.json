@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "axons.mcsh.gg",
-    "port": 25565,
+    "ip": "axons.aternos.me",
+    "port": 14130,
     "version": "",
     "try-creative": false
   },
